@@ -20,7 +20,7 @@ const CONFIG = {
   avatar:              "assets/avatar.jpg",
   backgroundVideo:     "assets/background.mp4",
   customCursor:        "assets/cursor.png",
-  customCursorHotspot: "0 0",    // "0 0" = tip of the cursor (top-left corner)
+  customCursorHotspot: "16 16",    // "0 0" = tip of the cursor (top-left corner)
 
   // ----------------------------------------------------------
   // AVATAR
@@ -75,7 +75,7 @@ const CONFIG = {
   // ----------------------------------------------------------
   cardMaxWidth:        "44rem",
   cardBorderRadius:    "85px",
-  cardBackground:      "rgba(200, 27, 27, 0.03)",
+  cardBackground:      "rgba(64, 64, 64, 0.03)",
   cardBorder:          "none",
   cardRevealDelay:     300,        // ms between entry click and card appearance
   cardTiltIntensity:   15,         // tilt degrees on mouse move (0 = disabled)
